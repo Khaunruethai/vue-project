@@ -1,0 +1,80 @@
+.login-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #5f7cff, #7da2ff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-card {
+  width: 360px;
+  background: #fff;
+  border-radius: 28px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.login-header {
+  height: 140px;
+  background: radial-gradient(circle at bottom right, #9fb5ff, #5f7cff);
+  position: relative;
+}
+
+.back-btn {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  background: rgba(0, 0, 0, 0.3);
+  color: #fff;
+}
+
+.login-content {
+  padding: 24px;
+
+  h1 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 24px;
+    text-align: center;
+  }
+}
+
+.login-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  a {
+    font-size: 0.85rem;
+    color: #5f7cff;
+    text-decoration: none;
+  }
+}
+
+.divider {
+  text-align: center;
+  margin: 20px 0;
+  font-size: 0.85rem;
+  color: #999;
+}
+
+.social-login {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 16px;
+
+  .v-btn {
+    background: #f5f5f5;
+  }
+}
+
+.signup {
+  text-align: center;
+  font-size: 0.9rem;
+
+  a {
+    color: #5f7cff;
+    font-weight: 600;
+    text-decoration: none;
+  }
+}

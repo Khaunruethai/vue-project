@@ -1,0 +1,26 @@
+@use './variables' as *;
+
+.app-card {
+  background: linear-gradient(
+    135deg,
+    $color-secondary,
+    $color-primary
+  );
+  border-radius: 20px;
+}
+
+.app-title {
+  letter-spacing: 0.5px;
+}
+
+.app-content {
+  background-color: rgba(255, 255, 255, 0.75);
+  border-radius: 16px;
+  padding: 20px;
+}
+
+.app-toggle {
+  background-color: rgba(255, 255, 255, 0.6);
+  border-radius: 14px;
+  padding: 6px;
+}

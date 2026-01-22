@@ -1,10 +1,8 @@
 <template>
   <v-app>
-    <v-main>
-      <v-container>
-        <h1>Hello Vuetify 👋</h1>
-        <v-btn color="primary">Click me</v-btn>
-      </v-container>
-    </v-main>
+    <router-view />
   </v-app>
 </template>
+
+<script setup>
+</script>

@@ -1,12 +1,32 @@
-# Vue + Vuetify Project
+# Vue 3 + Vuetify Admin Dashboard
 
-Admin dashboard built with Vue 3 and Vuetify.
+Admin dashboard web application built with **Vue 3**, **Vuetify 3**, and **Vite**.
+This project follows modern frontend best practices with a clean structure,
+Material Design UI, and scalable architecture.
 
-## Tech Stack
+---
+
+## 🚀 Features
+- Vue 3 with Composition API
+- Vuetify 3 (Material Design UI)
+- Responsive layout (Desktop / Tablet / Mobile)
+- Reusable components
+- Ready for CRUD & API integration
+- Clean and maintainable project structure
+
+---
+
+## 🛠 Tech Stack
 - Vue 3
-- Vuetify
+- Vuetify 3
 - Vite
+- JavaScript (ES6+)
+- Node.js / npm
 
-## Setup
+---
+
+## 📦 Project Setup
+
+Install dependencies:
+```bash
 npm install
-npm run dev
